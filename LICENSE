@@ -1,4 +1,4 @@
-Agent Review — Proprietary License
+Agent Viewer — Proprietary License
 
 Copyright (c) 2026 sitarist. All rights reserved.
 
@@ -18,8 +18,9 @@ files (the "Software") are the proprietary property of the copyright holder.
    redistribute the Software.
 
 3. Third-party components included in the Software are licensed under their
-   own terms; see THIRD_PARTY_NOTICES (where provided). Nothing in this license
-   restricts rights granted by those third-party licenses.
+   own terms; see THIRD_PARTY_NOTICES.md (shipped with the extension package and the
+   plugin bundle). Nothing in this license restricts rights granted by those
+   third-party licenses.
 
 4. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -29,4 +30,4 @@ files (the "Software") are the proprietary property of the copyright holder.
    CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 For licensing enquiries, open an issue at
-https://github.com/sitarist357/agent-review-releases
+https://github.com/sitarist357/agent-viewer-releases

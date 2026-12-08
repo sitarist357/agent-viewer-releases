@@ -1,22 +1,22 @@
 {
-  "name": "agent-review",
-  "description": "Agent Review: record and review Claude Code edits",
+  "name": "agent-viewer",
+  "description": "Agent Viewer: record and review Claude Code edits",
   "owner": {
     "name": "sitarist"
   },
   "plugins": [
     {
-      "name": "agent-review",
+      "name": "agent-viewer",
       "source": {
         "source": "archive",
-        "url": "https://github.com/sitarist357/agent-review-releases/releases/download/v0.1.0/agent-review-plugin-0.1.0.zip",
-        "sha256": "e94bde5b94d29d12ec0850dc28ac95f336859ffccc75ffe78c1a50d1ee8ce66a"
+        "url": "https://github.com/sitarist357/agent-viewer-releases/releases/download/v0.2.0/agent-viewer-plugin-0.2.0.zip",
+        "sha256": "9f9c5b4965361098bcacb883c5cfa2cd3b825226de2f48b5331c8fd54984840a"
       },
-      "description": "Records Claude Code edits per session/turn/subagent/tool call for review in the Agent Review VS Code extension",
+      "description": "Records Claude Code edits per session/turn/subagent/tool call for review in the Agent Viewer VS Code extension",
       "author": {
         "name": "sitarist"
       },
-      "version": "0.1.0"
+      "version": "0.2.0"
     }
   ]
 }

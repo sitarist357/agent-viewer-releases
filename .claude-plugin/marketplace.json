@@ -9,14 +9,14 @@
       "name": "agent-viewer",
       "source": {
         "source": "archive",
-        "url": "https://github.com/sitarist357/agent-viewer-releases/releases/download/v0.2.0/agent-viewer-plugin-0.2.0.zip",
-        "sha256": "9f9c5b4965361098bcacb883c5cfa2cd3b825226de2f48b5331c8fd54984840a"
+        "url": "https://github.com/sitarist357/agent-viewer-releases/releases/download/v0.3.0/agent-viewer-plugin-0.3.0.zip",
+        "sha256": "668ec065cc87c51a1b6ced061eacca3bbb091392272fe501bfae5db8c8aa74be"
       },
       "description": "Records Claude Code edits per session/turn/subagent/tool call for review in the Agent Viewer VS Code extension",
       "author": {
         "name": "sitarist"
       },
-      "version": "0.2.0"
+      "version": "0.3.0"
     }
   ]
 }
